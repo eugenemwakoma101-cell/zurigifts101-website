@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+    <div  class="box"id="box1">HI</div>
+    <div  class="box"id="box2">HEY</div>
+    <div  class="box"id="box3">WW</div>
+
+    
+    <img src="image/mamas milk.jpg">
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+    <a href="Google.com">
+        <p3>Google.com</p3>
+    </a>
+    <a href="https://drakerelated.com">
+        <h1>OVO SOUNDS</h1>
+    </a>
+   <div class="container">
+     <div class="box" id="box1">1</div>
+     <div class="box" id="box2">2</div>
+     <div class="box" id="box3">3</div>
+     <div class="box" id="box4">4</div>
+   </div>
+   
+   </body>
+</html>
+body{
+     background:linear-gradient(to left, skyblue,lightgreen);
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+
+ }
+#h1{
+    color:white;
+ }
+p{
+    color: brown;
+    font-family: "consolas", sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: dotted;
+    font: size 10px;
+
+}
+
+#h2{
+    color:whitesmoke;
+}
+#p1{
+    border-style:outset;
+    border-top-style: double;
+    border-width:5px;
+    border-color: gold;
+    border-radius:2px;
+    padding:2px
+}
+
+
+
+
+body{
+    background-image:url(image/mamas\ milk.jpg)
+}
+h1{
+    color:rgb(228, 213, 213);
+ }
+p{
+    color: brown;
+    font-family: "consolas", sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: dotted;
+    font: size 10px;
+
+}
+body{
+    border:2px solid;
+}
+#box1{
+    border:5px solid;
+    width: 250px;
+    height:260px;
+    font-size:22px;
+    background:greenyellow;
+    padding: 50px;
+    margin left: auto;
+    margin right: auto;
+}
+#box2{
+    border:5px  solid;
+    width:250px;
+    height:260px;
+    font-size:22px;
+    background:dodgerblue;
+}
+#box1{
+    border:1px solid;
+    height: 300px;
+    width:300px;
+    background-color: skyblue;
+
+    position:relative;
+    top:0px;
+    right:0px;
+
+
+}
+#box2{
+    border:1px solid;
+    height: 100px;
+    width: 100px;
+    background-color:tomato;
+
+    position: absolute;
+
+    top: 100px;
+    left: 100px;
+}
+p::first-letter{
+    font-size: 40px;
+    font-style:italic;
+}
+p::first-line{
+    color:skyblue;
+
+}
+li::before{
+    content: "🔥";
+}
+#CSS::after{
+    content:"💀";
+}
+li::marker{
+    color:rgb(196, 19, 19);
+
+}
+p::selection{
+    color:white;
+    background:black;
+}
+#h1{
+    text-shadow: 0px 0px 5px red, 0px 5px yellowgreen;
+    box-shadow: 5px 5px 5px rgb(75, 95, 161);
+}
+#h2:hover{
+    box-shadow: 5px 5px 5px black;
+    text-decoration: wavy;color: aqua;
+}
+body{
+    margin:0;
+}
+.box{
+    border:4px solid;
+    width:250px;
+    height:250px;
+    border-radius: 1%;
+    font-size: 12rem;
+    text-align:center;
+    background-color: greenyellow;
+    
+    transform:translateX(100px) rotateZ(45deg) scale(0.5);
+
+
+}
+#box1{
+    border: 4px solid;
+    width: 250px;
+    height:250px;
+    border:5px solid;
+    font-size: 12em;
+    text-align:center;
+    background-image: url(image/Эщкере.webp);
+    
+    transform:translateX(100%) rotate3d(90deg) scale(0.5);
+}
+#box2{
+    background-color: rebeccapurple;
+}
+#box3{
+    background:green;
+}
+img{
+    width:250px;
+    height:250px;
+
+    transform: translateX(100%) translateY(200%) rotate(90deg) scale(0.5);
+}
+
+
+body{
+    background-image:url(image/For\ all\ the\ dogs\ \(2\).webp)
+}
+a::after{
+    color:gray;
+}
+a:hover{
+    color: tomato;
+}
+a::content{
+    color: brown;
+}
+.container{
+    display: flex;
+    border:10px solid black;
+    height:90vh;
+}
+.box{
+    width: 150px;
+    height:150px;
+    font-size: 8em;
+    text-align: center;
+}
+#box1{
+    background-color: hsl(0, 100%, 70%);
+    align-self: flex-start;
+}
+#box2{
+    background-color: hsl(52, 100%, 70%);
+
+}
+#box3{
+    background-color: hsl(111, 100%, 70%);
+}
+#box4{
+    background-color: hsl(201, 100%, 70%);
+}
+body{
+    background:linear-gradient(to right,pink,white);
+    height: 100vh;
+}
+h1{
+    color:pink;
+    color-scheme: calc(50%);
+    position:center;
+    outline-offset: 2cap;
+    border-style: dotted;
+}
+
+
+#box{
+    width: 250px;
+    height: 250px;
+    background-color: red;
+    font-size: 13em;
+    text-align: center;
+    animation-name: slideright;
+    animation-duration: 2s;
+
+}
+@keyframes slideleft{
+    from{transform: translateX(100px)}
+}
+@keyframes slideup{
+    to{transform: translateX(100px);}
+}
+@keyframes slideright{
+    to{transform: translateX(300px);}
+}
+#button1{
+    color:blueviolet;
+    background-color: black;
+}
+#button:hover{
+    color: pink;
+}
+#button::after{
+    color:grey;
+}
+@keyframes  slideright{
+    to{transform: translateX(300px);}
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZuriGifts</title>
+    <link rel="stylesheet" href="animation.css">
+</head>
+<body>
+    <h1> WELCOME TO ZURI GIFTS</h1>
+    
+    <div class="box"id="box">HI</div>
+    <br>
+    <a href="mailto:mwakomaeugene@gmail.com" target="_blank">
+    <button id="button1">GREYMOOR </button>
+    </a>
+    <form action="action_page.php" method="POST">
+        <div>
+        <label for="fname">First name</label>
+        <input type="text" id="fname" name="fname" placeholder="spongebob">
+        </div>
+        <br>
+        <div>
+        <label for="lname">Last name</label>
+        <input type="text" id="lname" name="lname" placeholder="squarepants"> 
+        </div>
+
+        <br>
+
+        <div>
+            <label for="pass">Password</label>
+            <input type="letters" id="pass" name="pass" maxlength="8" placeholder="sponsor" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="mwakoma@gmail.com" aria-required="true">
+
+        </div>
+        <br>
+
+        <div>
+            <label for="Mr.">MR.</label>
+            <input type="radio" id="mr" name="title" value="mr">
+
+            <label for="mrs">Mrs</label>
+            <input type="radio" id="mrs" name="title" value="mrs">
+
+            <label for="phd">Phd.</label>
+            <input type="radio" id="phd" name="title" value="phd">
+        </div>
+        <div>
+            <label for="tel">Telephone:</label>
+            <input type="tel" id="tel" name="tel" placeholder="01234556" required>
+        </div>
+
+
+        <br>
+
+        <div>
+            <label for="bdate">birthdate</label>
+            <input type="date" id="bdate" name="bdate" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity">
+        </div>
+        
+
+        <div>
+            <input type="reset">
+        </div>
+        <br>
+        <div>
+            <input type="submit">
+        </div>
+        <br>
+        
+        <a id="a1" href="Next page" target="_blank">
+            <button id="button2">NEXT PAGE</button>
+        </a>
+        
+        <div>
+            <label for="payment">Payment Method:</label>
+            <select id="payment" name="payment">
+                <option value="visa">Visa</option>
+                <option value="Mpesa">Mpesa</option>
+                <option  value="Airtel">Airtel</option>
+                <option value="send wave">Send wave</option>
+                <option value="paypal">Paypal</option>
+                <option value="cash">Cash</option>
+                <option value="lipa dogo dogo">Lipa mdogo dogo</option>
+            </select>
+
+        </div>
+
+
+    
+    </form>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+    
+    <div id="calculator">
+        <input id="display" readonly>
+        <div id="keys">
+            <button onclick="appendToDisplay('+')">+</button>
+            <button onclick="appendToDisplay('7')">7</button>
+            <button onclick="appendToDisplay('8')">8</button>
+            <button onclick="appendToDisplay('9')">9</button>
+            <button onclick="appendToDisplay('-')">-</button>
+            <button onclick="appendToDisplay('4')">4</button>
+            <button onclick="appendToDisplay('5')">5</button>
+            <button onclick="appendToDisplay('6')">6</button>
+            <button onclick="appendToDisplay('*')">*</button>
+            <button onclick="appendToDisplay('1')">1</button>
+            <button onclick="appendToDispaly('2')">2</button>
+            <button onclick="appendToDispaly('3')">3</button>
+            <button onclick="appendToDisplay('/')">/</button>
+            <button onclick="appendToDisplay('0')">0</button>
+            <button onclick="appendToDisplay('.')">.</button>
+            <button onclick="calculate('=')">=</button>
+            <button onclick="clearDisplay('C')">C</button>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link ref="stylesheet" href="style3.css">
+</head>
+<body>
+    <h1>Float Pictures</h1>
+
+
+     <div class="box">Box1</div>
+     <div class="box">Box2</div>
+     <div class="box">Box3</div>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia debitis ipsa sit? Voluptate facere quam mollitia? Adipisci fugiat similique cum error eligendi omnis itaque natus, molestias nemo blanditiis earum id.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt harum officiis esse, quae est ullam voluptas, dicta odit veniam incidunt magnam impedit porro dolor corrupti doloribus? Doloribus odit iusto a.</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam nihil asperiores ratione, sapiente perspiciatis soluta? Repellendus cupiditate molestias odit. Quae expedita distinctio perspiciatis nesciunt? Vitae facere laboriosam commodi velit earum?</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My second website</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+ <h1 id="h1">This is my website</h1>
+
+ <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, sapiente, molestias alias recusandae vero corrupti aliquid veritatis hic eum molestiae quisquam quia delectus officia praesentium doloribus laboriosam sequi ipsum? Voluptatem.</p>
+ <p id="p2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nulla error cupiditate autem dolor quis, at labore harum explicabo earum consequuntur ipsa architecto optio fuga mollitia? Sit voluptatem numquam accusamus.</p>
+ <p ide="p3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui debitis nihil aut laboriosam. Quo earum ea tempore ratione vitae hic aliquam nesciunt harum dolore nam? Ipsa officia nesciunt harum magnam.</p>
+
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body id="body1">
+    <h1 id="h2">Borders</h1>
+
+
+    <p id="p1">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod dolorem quidem quo tempora molestias reiciendis aspernatur, vero accusantium laboriosam ipsum voluptates libero autem quos magni ex repellendus? Sequi, alias praesentium!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe quas, in assumenda magni nam dolorem atque similique est sed commodi nostrum ut maiores labore laboriosam accusantium provident veritatis. Ut, delectus.</p>    
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis minima ex cupiditate nesciunt cum id rem. Cupiditate ea sed nesciunt tenetur architecto eligendi sequi quas quasi in, quo modi distinctio!</p>
+    <a href="page1.html"
+    target="_blank"
+    title="goes to page 1">
+      click to go to page 1
+     </a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGE1</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <h1>OI CVNT</h1>
+
+
+    
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eum consequatur inventore dolores iure rem quibusdam, cumque cupiditate necessitatibus aliquid eius adipisci quam tempora, debitis excepturi quasi praesentium in pariatur. Eos.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati dignissimos vel optio cum voluptate provident officiis doloremque, rem nostrum velit facere enim sit magnam tempore quidem totam minima voluptas deleniti.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nam facere deserunt minus accusamus quasi inventore explicabo ea beatae amet pariatur numquam iure commodi, tempora ab dolores? Dolorem tempore nisi fugiat?</p>
+    
+    
+    <div id="box1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quod ipsa minima cupiditate facilis earum minus necessitatibus similique, hic laboriosam aliquam, deleniti officiis illum officia eligendi. Recusandae repudiandae eligendi ipsa! Quae!</div>
+    <br>
+    <div id="box2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti minus perspiciatis quaerat asperiores voluptatibus deserunt voluptas debitis, id beatae blanditiis officiis distinctio possimus. Non dignissimos aspernatur quisquam eveniet nihil consectetur.</div>
+
+   <a href="page2.html"
+    target="_blank"
+    title="goes to page 2">
+    O! CVNT CLICK ME TO GO TO PAGE 2</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 2</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>\
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    
+    
+
+    <div id="box1">
+        <div id="box2"></div>
+    </div>
+    
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>\
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet fugit eveniet quibusdam animi beatae tempora unde ut quod magnam. Odit asperiores, numquam impedit accusamus ab tempore doloribus neque illum at.</p>
+    
+    
+
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUdo elements</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <h1 ID="h1">WELCOME TO MY WEBPAGE</h1>
+
+    <h2 id="h2">FOR ALL THE DOGS</h2>
+    
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet odio dolores facere hic alias dolorum earum nobis accusantium dolor ullam corporis libero asperiores tenetur quisquam consequatur, pariatur nisi ipsum voluptatibus?</p>
+
+    <li id="HTML"> HTML</li>
+    <li id="CSS">CSS</li>
+    <li id="Javascript">Javascript</li>
+   </ul>
+
+   <ul id="list2">
+    <li id="C#">C#</li>
+    <li id="C++">C++</li>
+    <li id="C">C</li>
+   </ul>
+</body>
+</html>
